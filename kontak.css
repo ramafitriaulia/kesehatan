@@ -1,0 +1,442 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #2e663b;
+    --teal: #0f9f80;
+    --light-teal: #e8f6f2;
+    --dark-text: #2c2e35;
+    --bg-utama: #f8f9fa;
+    --text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.banner {
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-utama);
+    padding-top: 65px;
+}
+
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-utama);
+    color: var(--dark-text);
+}
+
+/* ===== Navbar ===== */
+.bg-glass {
+    background-color: rgba(255, 255, 255, 0.85) !important;
+    backdrop-filter: blur(12px) saturate(180%);
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.t-none {
+    text-decoration: none;
+}
+
+.navbar {
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.4s ease;
+}
+
+.navbar-brand {
+    color: var(--green) !important;
+    font-size: 1.5rem !important;
+    letter-spacing: -0.5px;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand span i {
+    color: var(--teal);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: inline-block;
+}
+
+.navbar-brand:hover span i {
+    transform: scale(1.2);
+}
+
+.navbar .nav-link {
+    color: #4a5568 !important;
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 8px 16px !important;
+    transition: all 0.3s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--teal) !important;
+}
+
+.navbar .nav-btn-cta {
+    background-color: var(--teal) !important;
+    color: #ffffff !important;
+    border-radius: 50px;
+    font-weight: 600 !important;
+    padding: 8px 24px !important;
+    box-shadow: 0 4px 12px rgba(15, 159, 128, 0.15);
+    transition: all 0.3s ease;
+}
+
+.navbar .nav-btn-cta:hover {
+    background-color: var(--green) !important;
+    box-shadow: 0 6px 18px rgba(46, 102, 59, 0.25);
+    transform: translateY(-1.5px);
+    color: #ffffff !important;
+}
+
+.navbar .nav-btn-cta::after {
+    display: none !important;
+}
+
+/* Navbar Top Style (Not Scrolled) */
+.navbar:not(.scrolled) {
+    background-color: var(--green) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+}
+
+.navbar:not(.scrolled) .navbar-brand {
+    color: #ffffff !important;
+}
+
+.navbar:not(.scrolled) .navbar-brand span i {
+    color: #ffffff !important;
+}
+
+.navbar:not(.scrolled) .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.navbar:not(.scrolled) .nav-link:hover,
+.navbar:not(.scrolled) .nav-link.active {
+    color: #ffffff !important;
+}
+
+.navbar:not(.scrolled) .nav-btn-cta {
+    background-color: #ffffff !important;
+    color: var(--green) !important;
+}
+
+.navbar:not(.scrolled) .nav-btn-cta:hover {
+    background-color: #f8f9fa !important;
+    color: var(--teal) !important;
+}
+
+.navbar:not(.scrolled) .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar:not(.scrolled) .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+
+/* ===== Hero Section ===== */
+#home h1 {
+    font-size: 50px;
+    text-shadow: var(--text-shadow);
+}
+
+.back {
+    line-height: 4;
+    font-size: small;
+    color: var(--green);
+}
+
+.back:hover {
+    color: var(--teal);
+}
+
+
+/* ===== Contact Form ===== */
+.kontak-form-wrapper {
+    background: #ffffff;
+    border: 2px solid rgba(15, 159, 128, 0.08);
+    border-radius: 20px;
+    padding: 40px 36px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    position: relative;
+    overflow: hidden;
+}
+
+.kontak-form-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--teal), var(--green), var(--teal));
+    background-size: 200% 100%;
+    animation: shimmer 3s ease infinite;
+}
+
+@keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.kontak-section-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--dark-text);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.kontak-section-title span {
+    color: var(--teal);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--dark-text);
+    margin-bottom: 8px;
+}
+
+.form-group label i {
+    color: var(--teal);
+    margin-right: 6px;
+}
+
+.form-control-kontak {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #e8ecf0;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-text);
+    background-color: #fafbfc;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.form-control-kontak:focus {
+    border-color: var(--teal);
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(15, 159, 128, 0.1);
+}
+
+.form-control-kontak::placeholder {
+    color: #b0b8c1;
+    font-weight: 400;
+}
+
+textarea.form-control-kontak {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.btn-kirim {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 14px 32px;
+    background: linear-gradient(135deg, var(--teal), var(--green));
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 6px 20px rgba(15, 159, 128, 0.2);
+    gap: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-kirim::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-kirim:hover::before {
+    left: 100%;
+}
+
+.btn-kirim:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(15, 159, 128, 0.3);
+}
+
+.btn-kirim:active {
+    transform: translateY(-1px);
+}
+
+.btn-kirim i {
+    font-size: 1.1rem;
+    transition: transform 0.3s ease;
+}
+
+.btn-kirim:hover i {
+    transform: translateX(4px);
+}
+
+
+/* ===== Info Samping ===== */
+.kontak-info-side {
+    background: #ffffff;
+    border: 2px solid rgba(15, 159, 128, 0.08);
+    border-radius: 20px;
+    padding: 36px 32px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    height: 100%;
+}
+
+.kontak-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.kontak-info-item:last-child {
+    margin-bottom: 0;
+}
+
+.kontak-info-item .info-icon-box {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    background: var(--light-teal);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    color: var(--teal);
+    transition: all 0.3s ease;
+}
+
+.kontak-info-item:hover .info-icon-box {
+    background: var(--teal);
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+.kontak-info-item h5 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--dark-text);
+    margin-bottom: 4px;
+}
+
+.kontak-info-item p {
+    font-size: 0.9rem;
+    color: #777;
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+
+/* ===== Toast ===== */
+.toast-success {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(135deg, var(--teal), var(--green));
+    color: #ffffff;
+    padding: 18px 28px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(15, 159, 128, 0.25);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 9999;
+    transform: translateX(120%);
+    opacity: 0;
+    transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.toast-success.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.toast-success i {
+    font-size: 1.3rem;
+}
+
+
+/* ===== Footer ===== */
+footer {
+    background-color: var(--green) !important;
+    padding: 40px 0;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    color: #555555 !important;
+    font-size: 0.95rem;
+}
+
+footer .footer-title {
+    font-size: 1.5rem;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #ffffff !important;
+    margin-bottom: 15px;
+}
+
+footer .unstyled-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer ul li {
+    line-height: 2;
+}
+
+.footer-icon {
+    margin-right: 8px;
+    color: #ffffff !important;
+}
+
+
+/* ===== Responsive ===== */
+@media (max-width: 991px) {
+    .kontak-form-wrapper {
+        padding: 28px 22px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .kontak-section-title {
+        font-size: 1.8rem;
+    }
+
+    .toast-success {
+        left: 16px;
+        right: 16px;
+        bottom: 16px;
+    }
+}
